@@ -1,0 +1,33 @@
+# Alpine Amnesia
+# Deep twilight purples from the forest, pink sunset sky as the accent.
+mode = "dark"
+
+accent = "#fa81a6"
+selection = "#3f2a84"
+muted = "#7d6cb8"
+
+background = "#160c40"
+dark_background = "#100836"
+darker_background = "#0b0430"
+lighter_background = "#261457"
+
+foreground = "#eadcf7"
+dark_foreground = "#9484c9"
+light_foreground = "#d8c8ef"
+bright_foreground = "#fbeefa"
+
+red = "#ff6f91"
+yellow = "#f9c98a"
+orange = "#f9a08a"
+green = "#a8e6c1"
+cyan = "#8fd3e8"
+blue = "#8fa6ff"
+magenta = "#c98ce6"
+brown = "#9a6a88"
+
+bright_red = "#ff8fa9"
+bright_yellow = "#fcdcae"
+bright_green = "#c2f0d4"
+bright_cyan = "#b0e2f0"
+bright_blue = "#adbfff"
+bright_magenta = "#dcaef0"
